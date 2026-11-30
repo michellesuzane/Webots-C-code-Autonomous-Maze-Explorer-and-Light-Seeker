@@ -1,0 +1,737 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.542388028763033 0.5478394804317187 0.6369357345406647 1.9982433155889492
+  position -0.015103108374994834 -1.462899774995146 9.12678896773072
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+  luminosity 0.3
+  castShadows FALSE
+}
+RectangleArena {
+  translation -0.049497 -0.0494972 0
+  rotation 0 0 1 -0.785395307179586
+  floorSize 5 4
+  floorAppearance Parquetry {
+    type "light strip"
+  }
+}
+Solid {
+  translation -0.697519064973614 0.2999226206259784 0.04970178466539184
+  rotation -4.572289112351876e-05 4.5424694013551446e-05 -0.9999999979230071 1.5642841913206162
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.76 0.01 0.1
+      }
+    }
+  ]
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.6973815668193883 -0.45998234546900635 0.04984304868905024
+  rotation -0.00011568062830890957 0.00011724299911904543 -0.9999999864360356 1.5838037434182994
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(6)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.5199433751865803 -2.6804062142083528e-05 0.048351923281888844
+  rotation -1.704004136342125e-05 1.7034135097706412e-05 -0.9999999997097375 1.5707166571635203
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 1.4 0.03 0.1
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.4923581100361858 0.4900933556313072 0.0496860714697099
+  rotation 0.0002884433775162119 -0.00029074430506279377 -0.9999999161340799 1.5767796613991736
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.8 0.01 0.1
+      }
+    }
+  ]
+  name "solid(20)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.2499991470762701 0.3000143403257443 0.049686077171132534
+  rotation 1.6309250318323664e-07 -1.6475548192481801e-07 -0.9999999999999732 1.5708036535620313
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.8 0.01 0.1
+      }
+    }
+  ]
+  name "solid(22)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.6531273580918193 -0.4900091560668999 0.04968612234833681
+  rotation -0.00012654562393475314 0.00012602734316005158 -0.9999999840516569 1.5668426252072543
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.8 0.01 0.1
+      }
+    }
+  ]
+  name "solid(24)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.8800153513408074 -0.09998366026593633 0.04984303674114847
+  rotation -0.00014041644608806978 0.00014273974145526875 -0.9999999799542937 1.5708132973829791
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(25)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.6479885113701511 -1.2713862183982823 0.04988228000000294
+  rotation -9.203202335607352e-10 9.346997910714148e-10 -0.9999999999999999 1.5849154861309869
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(30)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.2600582964898748 -1.2807528868761566 0.04988228260239022
+  rotation -4.918359993946637e-05 4.8782019173228877e-05 -0.9999999976006441 1.5629432323876111
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(36)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.012433144491789961 -1.2818047445780951 0.04988228002364197
+  rotation -1.2561727792551768e-09 1.2745135700803231e-09 -1 1.5844301403012127
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(37)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.37297811102513545 -1.2807344301455899 0.04988228005165226
+  rotation 3.4247745809080192e-06 -3.1752987623685566e-06 -0.9999999999890942 1.4993326316639524
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(40)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.6035957030043442 -1.1599990600772845 0.04979202095070348
+  rotation 0.00012756191205179668 -0.0001277525043772606 -0.9999999837036279 1.5719194242098615
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.53 0.01 0.1
+      }
+    }
+  ]
+  name "solid(41)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.023436505643393897 -0.7502109632140439 0.049882270282605466
+  rotation -0.00012043168716134729 0.00011774687582683019 -0.9999999858159409 1.5479861674390856
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(38)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.25164780219826327 -0.7400080374406585 0.04988227012792779
+  rotation 3.73628556125972e-05 -3.9162261758592824e-05 -0.9999999985351673 1.6194319137602802
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(39)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.8800033060740199 -0.9700106156370062 0.04964685344547894
+  rotation -1.4172827164469717e-05 1.41730673002703e-05 -0.9999999997991276 1.5707931049802704
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.9 0.01 0.1
+      }
+    }
+  ]
+  name "solid(29)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.36093922064624284 0.92076454801813 0.04466336031111591
+  rotation -2.186051299307471e-18 2.550851991096084e-18 1 3.141273347320092
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 1.7 0.08 0.1
+      }
+    }
+  ]
+  name "solid(14)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.8451466238840513 0.6825259768275762 0.04988227765072638
+  rotation -0.0035329909175295755 8.395432364754625e-05 0.9999937554439269 0.016792187310172204
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(3)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.36141304442124333 0.6856324183419865 0.04967039228487809
+  rotation -0.03580172217706306 -9.302801623008979e-05 0.9993589085183284 0.004441330395409865
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.28 0.03 0.1
+      }
+    }
+  ]
+  name "solid(15)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.10468306686815963 0.7008357577635972 0.04988228275654532
+  rotation -0.009261227655758432 -0.00013754666152474625 0.9999571044515979 0.029688555846329234
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(19)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.6844749598513348 0.09501167744544388 0.04984302918882364
+  rotation -0.0019481329961460704 -5.01192206209547e-05 0.9999981011311436 0.05244346720873117
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(21)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.44652305819513255 -0.09910998320935534 0.04984301993398365
+  rotation 0.009354507179502508 0.00014619808602190913 0.9999562349530846 0.03060672933273469
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(23)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.44965794412931775 -0.8863730830441331 0.04984302088214411
+  rotation 0.021773074634064627 0.0003290653877286984 0.9997628843565608 0.016590436198664196
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(32)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.28827479635012543 -0.8985534365618457 0.04975672770316084
+  rotation 0.0008858305576430993 6.829305911319755e-06 0.9999996076287148 0.016438147799078807
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.62 0.01 0.1
+      }
+    }
+  ]
+  name "solid(34)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.17300238462241868 -1.1330421414753473 0.04984304002387575
+  rotation -1.7676787308442702e-08 -3.095293955225852e-10 0.9999999999999999 0.035010792925972284
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(35)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.45476898322351794 -1.1208530510363561 0.04984304000629988
+  rotation 1.1639968080110638e-06 1.3959214925057104e-08 0.9999999999993225 0.024220631946560576
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(33)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 1.0711293020207706 -0.29886563336928773 0.04984305004914833
+  rotation 0.008289218301238377 0.0001376601464946796 0.9999656343643208 0.03280519117606635
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(26)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 1.0745457192017749 -0.5139134544127522 0.04984302971747316
+  rotation -0.030307596481965616 -9.605476074348094e-05 0.9995406146670425 0.005543088425749602
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(27)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.9994867243160679 0.3299975292112319 0.04972531934676813
+  rotation -2.9786265266042797e-05 2.9738629710141682e-05 -0.9999999991141961 1.5689680546439069
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.7 0.01 0.1
+      }
+    }
+  ]
+  name "solid(5)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.2295727012328804 0.5211444942881966 0.04988227546386519
+  rotation 0.00011043384612594725 -0.00011305726772002112 -0.9999999875112099 1.6059840934698701
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(16)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.03982539932326007 0.541388216227992 0.04988227790632673
+  rotation 2.661379276401107e-07 -2.795836732141487e-07 -0.9999999999999255 1.5692745899792746
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(18)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -1.2064618099462248 0.6531581858925157 0.04982339492952362
+  rotation -3.059114099248993e-06 2.8465582825854235e-06 -0.9999999999912694 1.5699975216050808
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.45 0.01 0.1
+      }
+    }
+  ]
+  name "solid(7)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -1.2046942986687617 0.11970753984596633 0.04989013131593746
+  rotation 7.964658794174229e-05 -8.232928542229962e-05 -0.9999999934391548 1.604218752671468
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.28 0.01 0.1
+      }
+    }
+  ]
+  name "solid(8)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -1.3499441331043056 0.2624409888744891 0.04988228194282849
+  rotation -0.0050701057812376805 -4.1981384235979646e-05 0.9999871460498531 0.016229514736402356
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(9)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -1.35246145792526 0.421574098284373 0.049882285921323016
+  rotation 0.0733345027511902 0.00039015571169142215 0.9973073239903316 0.01088230497284384
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(10)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -1.10386936421219 -0.010003172034231017 0.04992151445791973
+  rotation 0.8741125718133739 -0.4829549168467705 0.051785713197158516 8.369768309607928e-06
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(11)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.12922673746513602 0.3841622458436955 0.049921514324996266
+  rotation 0.01950997299841698 0.0012167535899365936 0.9998089219767456 0.0003905384475316659
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(17)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 1.277826720868408 -0.4001122712038722 0.04990974938635068
+  rotation 3.0246346072066174e-05 3.0735466380736225e-05 0.9999999990702448 1.5864487920647332
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.23 0.01 0.1
+      }
+    }
+  ]
+  name "solid(28)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.7674003439975239 -1.4225922364483385 0.049909741901503116
+  rotation 0.008153727963746136 -8.939563766900331e-05 -0.9999667538117021 0.022397394124194538
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.23 0.01 0.1
+      }
+    }
+  ]
+  name "solid(31)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.1361174287909136 -1.4200036685811184 0.0499058211919301
+  rotation -0.0005967896126529752 -0.016613636017577014 0.9998618059214153 6.062862301888885e-06
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.24 0.01 0.1
+      }
+    }
+  ]
+  name "solid(42)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation 0.13334615113835996 -0.5974754825108731 0.049905825284754166
+  rotation -0.005621018819627321 -0.00022961499665811872 -0.9999841755869853 0.021573156453998342
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.24 0.01 0.1
+      }
+    }
+  ]
+  name "solid(44)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.4838756709140026 -1.4200041681309832 0.04990974431684586
+  rotation -0.5331903051500081 -0.018973836561527006 0.8457825323451519 1.6886343389415466e-06
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.23 0.01 0.1
+      }
+    }
+  ]
+  name "solid(43)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -1.0050447367835846 -0.17999953024873122 0.04992152086991215
+  rotation -0.00011138143536764455 -0.00011142086451916824 0.9999999875897833 1.5711796323204277
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(13)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -1.506490023689377 0.33976269670020864 0.04992152290298316
+  rotation -5.615814438596862e-05 -5.6860933107602797e-05 0.9999999968065486 1.5828059478329675
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(46)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.6348902757283951 -0.6697832510259935 0.04992151668930177
+  rotation -1.510819493759034e-07 -3.5942850979255404e-07 0.9999999999999242 -3.1410883467375967
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(45)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.8499615888631391 -0.2675328288111384 0.049882268643688846
+  rotation 4.605126087925137e-05 7.1191183412943114e-06 0.9999999989142999 0.01642767683330932
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject USE innerWall
+}
+Solid {
+  translation -0.8500729636949762 -0.08000084426194591 0.049882272570570485
+  rotation -0.08904122759538861 0.0013766084639183873 0.99602698996435 1.5188401460978699e-05
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(4)"
+  boundingObject USE innerWall
+}
+PointLight {
+  attenuation 0 0 1
+  location 0.17 -0.7 0.4
+  radius 80
+}
+E-puck {
+  hidden position_0_0 14723.274102194255
+  hidden position_0_1 17062.699276921376
+  hidden linearVelocity_0 0.04287118018835739 7.868175999477665e-05 -1.0692843960928397e-05
+  hidden angularVelocity_0 0.000642715914343133 0.0020740702335148957 0.00010067811187334175
+  hidden rotation_1 0 -1 0 4.512257834695964
+  hidden linearVelocity_1 0.04288272099588952 -3.341061499557291e-05 2.322158179726258e-05
+  hidden angularVelocity_1 -0.4920994630032747 2.144137660893401 0.001560323331856352
+  hidden rotation_2 0 -0.9999999999999999 0 2.4320173783811585
+  hidden linearVelocity_2 0.0428341744754832 0.0001747910363184179 -3.224915534383674e-05
+  hidden angularVelocity_2 -0.5025467299050393 2.1417056638989624 0.0033319250522794684
+  translation -0.8840543818337797 -0.12184175788797029 -5.374226337016841e-05
+  rotation 0.006393879856978101 -0.010729924582715992 0.9999219904666683 0.2285467016693349
+  controller "maze_robot"
+}
